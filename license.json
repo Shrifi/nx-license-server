@@ -42,6 +42,16 @@
 "requiredBuild": "1.7",
 "expires": "never",
 "notes": "AX-01 en modo prueba (CLIENT_TEST=true: oculto y con contraseña). Desactivar tras abrir."
+},
+{
+"name": "[EU] IMPERIVMLIFE 2 • COP vs MAFIA • WL -> nexusgamingpro.com/imperivmlife [ES/IT/FR/PT]",
+"publicAddress": "5.9.111.91",
+"publicPort": 30130,
+"scenarioId": "{103014311BAA312D}Missions/IMPERIVM.conf",
+"enabled": true,
+"requiredBuild": "1.7",
+"expires": "never",
+"notes": "IMPERIVM Life 2 (PRO8 / i5, antes Reforger PRO8-02). Jugador compartido con AX-01; mundo propio."
 }
 ]
 }
